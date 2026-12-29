@@ -95,4 +95,5 @@ Developed a multi-page interactive insurance analytics solution covering **10,00
 Explore the interactive Health Insurance Analytics report:
 
 [**Open Health Insurance Analytics Dashboard ↗**](https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=e3383eec-5cac-4cba-90cd-96e6155c208a&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer)
+
 Note: Access may require signing in with an authorised Microsoft account.
