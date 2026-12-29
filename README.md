@@ -36,31 +36,31 @@ The project consists of five interactive report pages, each designed to address 
 
 Provides a consolidated view of insurance portfolio performance, including earned premiums, claims paid, loss ratio, combined ratio, underwriting profit and regional performance.
 
-![Executive Overview](images/HI_Executive_Overview.png)
+![Executive Overview](images/HI_PowerBI_Executive_Overview.png)
 
 ### 2. Policy & Premium Portfolio
 
 Analyses policy distribution, active and terminated policies, premium contribution by metal tier, plan type, payment frequency and policy performance.
 
-![Policy and Premium Portfolio](images/HI_Policy_Premium_Portfolio.png)
+![Policy and Premium Portfolio](images/HI_PowerBI_Policy&Premium_Portfolio.png)
 
 ### 3. Client & Geography
 
 Explores customer demographics, age distribution, gender, income bands, geographical distribution and regional performance.
 
-![Client and Geography](images/HI_Client_Geography.png)
+![Client and Geography](images/HI_PowerBI_Client&Geography.png)
 
 ### 4. Claims Analysis
 
 Examines claims trends, diagnosis categories, denial reasons and claim processing patterns using Pareto analysis and Key Influencers.
 
-![Claims Analysis](images/HI_Claims_Analysis.png)
+![Claims Analysis](images/HI_PowerBI_Claims_Analysis.png)
 
 ### 5. Broker & Agency Performance
 
 Evaluates broker productivity, written premiums, commission expenses, loss ratios and agency-level contributions through broker leaderboards and performance comparisons.
 
-![Broker and Agency Performance](images/HI_Broker_Agency_Performance.png)
+![Broker and Agency Performance](images/HI_PowerBI_Broker&Agency_Performance.png)
 
 ## Key Features
 
