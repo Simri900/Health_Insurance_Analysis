@@ -90,9 +90,9 @@ Evaluates broker productivity, written premiums, commission expenses, loss ratio
 
 Developed a multi-page interactive insurance analytics solution covering **10,000 policies, 7,000 clients, 1,000 claims and 100 brokers**, enabling analysis of premium performance, claims expenditure, portfolio risk and operational efficiency through a unified Power BI reporting environment.
 
-Explore the interactive dashboard through the published Microsoft Fabric app:
+## Live Power BI App
 
-Open Olist E-Commerce Analytics
-https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=e3383eec-5cac-4cba-90cd-96e6155c208a&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer
-HI_published link
+Explore the interactive Health Insurance Analytics report:
+
+[**Open Health Insurance Analytics Dashboard ↗**](https://app.fabric.microsoft.com/Redirect?action=OpenApp&appId=e3383eec-5cac-4cba-90cd-96e6155c208a&ctid=12b4fbf9-dea8-4490-bede-9cc40309ad61&experience=fabric-developer)
 Note: Access may require signing in with an authorised Microsoft account.
